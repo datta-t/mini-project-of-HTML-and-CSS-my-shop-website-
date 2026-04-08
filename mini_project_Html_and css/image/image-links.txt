@@ -1,0 +1,21 @@
+1 Smartphone https://images.unsplash.com/photo-1511707171634-5f897ff02aa9
+2 Laptop https://images.unsplash.com/photo-1517336714731-489689fd1ca8
+3 Headphones https://images.unsplash.com/photo-1505740420928-5e560c06d30e
+4 Smartwatch https://images.unsplash.com/photo-1523275335684-37898b6baf30
+5 Camera https://images.unsplash.com/photo-1519183071298-a2962be96c16
+6 Mouse https://images.unsplash.com/photo-1587829741301-dc798b83add3
+7 Keyboard https://images.unsplash.com/photo-1541140532154-b024d705b90a
+8 Speaker https://images.unsplash.com/photo-1583225272820-6a3f0c6c44b1
+9 Gaming Console https://images.unsplash.com/photo-1606813902914-8f68c0db37f5
+10 Monitor https://images.unsplash.com/photo-1527443154391-507e9dc6c5cc
+11 Tablet https://images.unsplash.com/photo-1496181133206-80ce9b88a853
+12 Printer https://images.unsplash.com/photo-1581291519195-ef11498d1cf5
+13 Router https://images.unsplash.com/photo-1561154464-82e9adf32764
+14 Powerbank https://images.unsplash.com/photo-1555617117-08fda9f60f02
+15 VR Headset https://images.unsplash.com/photo-1583394838336-acd977736f90
+16 Drone https://images.unsplash.com/photo-1585386959984-a4155228f5f5
+17 Laptop Setup https://images.unsplash.com/photo-1593642634315-48f5414c3ad9
+18 Smartphone Pro https://images.unsplash.com/photo-1598327105666-5b89351aff97
+19 Earbuds https://images.unsplash.com/photo-1623126908029-58cb08a2b272
+20 Smart TV https://images.unsplash.com/photo-1602526219045-bb3a7f86a52b
+21 Webcam https://images.unsplash.com/photo-1585060544812-6b45742d762f
